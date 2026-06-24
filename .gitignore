@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+# Xcode
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
